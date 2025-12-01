@@ -1,6 +1,8 @@
-import './assets/main.css'
-
 import { createApp } from 'vue'
 import App from './App.vue'
+import router from './router'      
+import './assets/main.css'         // Tailwind
 
-createApp(App).mount('#app')
+createApp(App)
+  .use(router)                     
+  .mount('#app')
