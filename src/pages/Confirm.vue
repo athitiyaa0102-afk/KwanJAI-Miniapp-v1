@@ -1,4 +1,4 @@
-<!-- Updated layout: two separate white cards (scan info + QR/payment) -->
+<!-- Updated layout: two separate white cards (scan info + QR/ment) -->
 <template>
   <div class="min-h-screen bg-[url('/img/bg-pink.png')] bg-cover bg-no-repeat font-sans text-gray-800">
     <header class="px-5 py-6">
@@ -12,7 +12,6 @@
     </header>
 
     <main id="content" role="main" class="px-5 pb-8">
-
       <!-- Card 1: Scan & Receipt Info -->
       <section class="max-w-3xl mx-auto bg-white rounded-2xl shadow-md overflow-hidden p-6 mb-6">
         <div class="flex flex-col items-center gap-4">
