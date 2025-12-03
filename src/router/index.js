@@ -1,5 +1,9 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import Package from '@/pages/Package.vue'
+import Confirm from '@/pages/Confirm.vue'
+import Thank from '@/pages/thank.vue'
+import Menu from '@/pages/menu.vue'
+import StructureTree from '@/pages/StructureTree.vue'
 
 const routes = [
   {
@@ -8,8 +12,24 @@ const routes = [
     component: Package,
   },
   {
-    path: '/',
-    redirect: '/package',   // เข้ามาหน้าแรกให้เด้งไป /package เลย
+    path: '/confirm',
+    name: 'Confirm',
+    component: Confirm,
+  },
+  {
+    path: '/thank',
+    name: 'Thank',
+    component: Thank,
+  },
+  {
+    path: '/structure-tree',
+    name: 'StructureTree',
+    component: StructureTree,
+  },
+  {
+    path: '/menu',
+    name: 'Menu',
+    component: Menu,
   },
 ]
 
