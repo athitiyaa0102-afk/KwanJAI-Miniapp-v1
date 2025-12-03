@@ -68,7 +68,6 @@
 
 <script setup>
 import { ref } from "vue"
-import Swal from "sweetalert2"
 
 // ชุดข้อมูลตัวอย่างก่อนเชื่อม API
 const tree = ref([

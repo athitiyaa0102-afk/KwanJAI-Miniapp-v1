@@ -27,7 +27,7 @@
           <p class="text-sm text-slate-600 -mt-1">เลือกแพ็กเกจให้เหมาะกับจำนวนพนักงานของคุณ</p>
         </div>
 
-        <img src="" class="w-28 h-28 object-contain" alt="">
+        <img src="/img/aiv6.png" class="w-28 h-28 object-contain" alt="">
       </div>
     </header>
 
